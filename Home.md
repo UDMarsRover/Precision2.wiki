@@ -3,4 +3,4 @@ Welcome to the Precision2 Wiki. This page will act as a source of information an
 ## Precision 2 Wiki Useful Pages
 |Page|Description|
 |---|---|
-TODO: Add Wiki Pages
+|[Creating Wiki pages](https://github.com/UDMarsRover/Precision2/wiki/Creating-Wiki-Pages)|Formatting information for creating consistent Wiki pages|
